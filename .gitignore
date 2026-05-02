@@ -1,0 +1,7 @@
+target/
+.m2repo/
+spring-boot.log
+spring-boot.err.log
+.env
+.github/java-upgrade/
+*.log

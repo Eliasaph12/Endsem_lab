@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Spring Boot",
+      "type": "shell",
+      "command": "mvn",
+      "args": [
+        "\"-Dmaven.repo.local=.m2repo\"",
+        "spring-boot:run"
+      ],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Build",
+      "type": "shell",
+      "command": "mvn",
+      "args": [
+        "\"-Dmaven.repo.local=.m2repo\"",
+        "clean",
+        "test"
+      ],
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}
